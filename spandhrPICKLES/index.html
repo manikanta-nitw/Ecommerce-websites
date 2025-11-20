@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Narasimha Pootharekulu - Authentic Andhra Sweets</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #cb2e2e;
+      --secondary: #e67e22;
+      --accent: #e74c3c;
+      --light: #fff8f0;
+      --dark: #5a576b;
+      --text: #333;
+      --gray: #f5f5f5;
+      --success: #385745;
+      --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      --radius: 12px;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #fff8f0 0%, #ffe6d5 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+    
+    /* Header Styles */
+    header {
+      background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
+      color: white;
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: var(--shadow);
+    }
+    
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    .logo h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+    
+    .logo p {
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+    
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    
+    .cart-icon {
+      position: relative;
+      cursor: pointer;
+    }
+    
+    .cart-count {
+      position: absolute;
+      top: -8px;
+      right: -8px;
+      background: var(--accent);
+      color: white;
+      border-radius: 50%;
+      width: 22px;
+      height: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      font-weight: bold;
+    }
+    
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(107, 81, 72, 0.8), rgba(96, 76, 69, 0.8)), 
+                  url('Screenshot 2025-06-09 121505.png') center/cover no-repeat;
+      padding: 3rem 0;
+      text-align: center;
+      color: white;
+      margin-bottom: 2rem;
+      min-height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero .container {
+      background-color: rgba(110, 38, 14, 0.7);
+      padding: 2rem;
+      border-radius: var(--radius);
+    }
+    
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    
+    .discount-badge {
+      display: inline-block;
+      background: var(--accent);
+      padding: 5px 15px;
+      border-radius: 30px;
+      font-weight: bold;
+      margin: 1rem 0;
+      animation: pulse 2s infinite;
+    }
+    
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+    
+    .whatsapp-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #25D366;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 1rem;
+      transition: all 0.3s;
+    }
+    
+    .whatsapp-btn:hover {
+      background: #128C7E;
+      transform: translateY(-3px);
+    }
+    
+    /* Products Section */
+    .section-title {
+      font-size: 1.8rem;
+      color: var(--dark);
+      margin: 2rem 0 1.5rem;
+      position: relative;
+      padding-bottom: 10px;
+    }
+    
+    .section-title::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 80px;
+      height: 4px;
+      background: var(--secondary);
+      border-radius: 2px;
+    }
+    
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 25px;
+      margin-bottom: 3rem;
+    }
+    
+    .product {
+      background: white;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform 0.3s, box-shadow 0.3s;
+      position: relative;
+    }
+    
+    .product:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+    
+    .product-image {
+      height: 200px;
+      background: var(--light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .product-content {
+      padding: 1.5rem;
+    }
+    
+    .product h4 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      color: var(--dark);
+    }
+    
+    .product-price {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0.5rem 0;
+    }
+    
+    .current-price {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    
+    .original-price {
+      font-size: 1rem;
+      color: #999;
+      text-decoration: line-through;
+    }
+    
+    .discount-percent {
+      background: var(--success);
+      color: white;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    
+    .qty-control {
+      display: flex;
+      align-items: center;
+      margin: 1rem 0;
+    }
+    
+    .qty-btn {
+      width: 30px;
+      height: 30px;
+      background: var(--gray);
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .qty-input {
+      width: 50px;
+      height: 30px;
+      text-align: center;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      margin: 0 5px;
+    }
+    
+    .add-to-cart {
+      width: 100%;
+      padding: 10px;
+      background: var(--primary);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    
+    .add-to-cart:hover {
+      background: var(--dark);
+    }
+    
+    /* Cart Sidebar */
+    .cart-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 200;
+      display: none;
+      justify-content: flex-end;
+    }
+    
+    .cart-sidebar {
+      width: 100%;
+      max-width: 400px;
+      height: 100%;
+      background: white;
+      padding: 20px;
+      overflow-y: auto;
+      transform: translateX(100%);
+      transition: transform 0.3s ease;
+      position: relative;
+    }
+    
+    .cart-overlay.active {
+      display: flex;
+    }
+    
+    .cart-overlay.active .cart-sidebar {
+      transform: translateX(0);
+    }
+    
+    .cart-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+      border-bottom: 1px solid #eee;
+    }
+    
+    .close-cart {
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: #777;
+    }
+    
+    .cart-items {
+      margin-bottom: 20px;
+      max-height: 40vh;
+      overflow-y: auto;
+    }
+    
+    .cart-item {
+      display: flex;
+      gap: 15px;
+      padding: 15px 0;
+      border-bottom: 1px solid #eee;
+    }
+    
+    .cart-item-image {
+      width: 80px;
+      height: 80px;
+      background: var(--light);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .cart-item-details {
+      flex: 1;
+    }
+    
+    .cart-item-name {
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+    
+    .cart-item-price {
+      color: var(--primary);
+      font-weight: 600;
+    }
+    
+    .cart-item-qty {
+      display: flex;
+      align-items: center;
+      margin-top: 8px;
+    }
+    
+    .remove-item {
+      color: var(--accent);
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: 5px;
+    }
+    
+    /* Customer Info Form */
+    .customer-info {
+      margin: 20px 0;
+      padding: 15px;
+      background: var(--gray);
+      border-radius: var(--radius);
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .form-group textarea {
+      resize: vertical;
+    }
+    
+    .cart-summary {
+      border-top: 1px solid #eee;
+      padding-top: 15px;
+    }
+    
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    
+    .total {
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin: 15px 0;
+    }
+    
+    .checkout-btn {
+      width: 100%;
+      padding: 12px;
+      background: var(--success);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    
+    .checkout-btn:hover {
+      background: #219653;
+    }
+    
+    .empty-cart {
+      text-align: center;
+      padding: 40px 0;
+    }
+    
+    /* Footer */
+    footer {
+      background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
+      color: white;
+      padding: 3rem 0 2rem;
+      margin-top: 3rem;
+    }
+    
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-bottom: 2rem;
+    }
+    
+    .footer-column h4 {
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      position: relative;
+      padding-bottom: 10px;
+    }
+    
+    .footer-column h4::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 50px;
+      height: 3px;
+      background: var(--secondary);
+    }
+    
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    
+    .social-links {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+    
+    .social-links a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      color: white;
+      transition: background 0.3s;
+    }
+    
+    .social-links a:hover {
+      background: var(--secondary);
+    }
+    
+    .copyright {
+      text-align: center;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header-content {
+        flex-direction: column;
+        gap: 15px;
+      }
+      
+      .hero h2 {
+        font-size: 2rem;
+      }
+      
+      .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      }
+      
+      .cart-sidebar {
+        max-width: 100%;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .hero h2 {
+        font-size: 1.8rem;
+      }
+      
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container header-content">
+      <div class="logo">
+        <img src="Screenshot 2025-06-09 141820.png" alt="Narasimha Pootharekulu Logo" class="logo-img">
+        <div class="logo-text">
+          <h1>Manchili Vari Narasimha Pootharekulu</h1>
+          <p>Traditional Andhra Sweets & Snacks</p>
+        </div>
+      </div>
+      
+      <div class="header-right">
+        <div class="contact">
+          <i class="fas fa-phone"></i> +91 9133707756
+        </div>
+        <div class="cart-icon" id="cartIcon">
+          <i class="fas fa-shopping-cart fa-lg"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </div>
+      </div>
+    </div>
+  </header>
+  
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h2>Authentic and unique taste of manchili Pootharekulu</h2>
+      <div class="discount-badge">
+        <i class="fas fa-tag"></i> 25% OFF ON ALL ITEMS
+      </div>
+      <p>Free Delivery near tanuku | Minimum Order ₹500</p>
+      <a href="https://wa.me/919133707756" class="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i> Order via WhatsApp
+      </a>
+    </div>
+  </section>
+  
+  <main class="container">
+    <!-- Sweet Items -->
+    <h2 class="section-title">Our Sweet Items</h2>
+    <div class="product-grid" id="sweetItems">
+      <!-- Products will be added by JavaScript -->
+    </div>
+    
+    <!-- Hot Snacks -->
+    <h2 class="section-title">Hot Snacks</h2>
+    <div class="product-grid" id="hotItems">
+      <!-- Products will be added by JavaScript -->
+    </div>
+  </main>
+  
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay" id="cartOverlay">
+    <div class="cart-sidebar">
+      <div class="cart-header">
+        <h3>Your Cart</h3>
+        <button class="close-cart" id="closeCart">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      
+      <div class="cart-items" id="cartItems">
+        <!-- Cart items will be added by JavaScript -->
+      </div>
+      
+      <!-- Customer Information Form -->
+      <div class="customer-info" id="customerInfo" style="display: none;">
+        <h4>Delivery Information</h4>
+        <div class="form-group">
+          <label for="customerName">Full Name*</label>
+          <input type="text" id="customerName" placeholder="Your full name" required>
+        </div>
+        <div class="form-group">
+          <label for="customerPhone">Phone Number*</label>
+          <input type="tel" id="customerPhone" placeholder="Your phone number" required>
+        </div>
+        <div class="form-group">
+          <label for="customerAddress">Full Address*</label>
+          <textarea id="customerAddress" rows="3" placeholder="Your complete delivery address" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="customerNotes">Special Instructions</label>
+          <textarea id="customerNotes" rows="2" placeholder="Any delivery notes or special requests"></textarea>
+        </div>
+      </div>
+      
+      <div class="cart-summary">
+        <div class="summary-row">
+          <span>Subtotal:</span>
+          <span id="subtotal">₹0</span>
+        </div>
+        <div class="summary-row">
+          <span>Discount (25%):</span>
+          <span id="discount">-₹0</span>
+        </div>
+        <div class="summary-row">
+          <span>Delivery:</span>
+          <span id="delivery">₹0</span>
+        </div>
+        <div class="summary-row total">
+          <span>Total:</span>
+          <span id="total">₹0</span>
+        </div>
+        
+        <button class="checkout-btn" id="checkoutBtn">
+          <i class="fab fa-whatsapp"></i> Place Order via WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-column">
+          <h4>About Us</h4>
+          <p>Narasimha Pootharekulu has been crafting authentic Andhra sweets and snacks for over 10 years. We use traditional recipes with the finest ingredients to bring you the taste of Andhra Pradesh.</p>
+        </div>
+        
+        <div class="footer-column">
+          <h4>Contact Us for more hot items for above number</h4>
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>manchili</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <span>+91 9133707756</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <span>orders@narasimhapootharekulu.com</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="footer-column">
+          <h4>Business Hours</h4>
+          <p>Monday - Sunday: 9:00 AM - 9:00 PM</p>
+          <p>Festive Seasons: 24 Hours Open</p>
+          
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="copyright">
+        <p>&copy; 2025 Narasimha Pootharekulu. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <script>
+    // Product Data
+    const products = {
+      sweets: [
+        {
+          id: "regular",
+          name: "Pootharekulu - Regular (10pcs)",
+          price: 300,
+          originalPrice: 400,
+          image: "image.png"
+        },
+        {
+          id: "medium",
+          name: "Pootharekulu - Medium (10pcs)",
+          price: 250,
+          originalPrice: 333,
+          image: "image copy 2.png"
+        },
+        {
+          id: "small",
+          name: "Pootharekulu - Small (10pcs)",
+          price: 210,
+          originalPrice: 280,
+          image: "image copy.png"
+        },
+        {
+          id:"little",
+          name: "Pootharekulu - Little (10pcs)",
+          price: 160,
+          originalPrice: 213.33,
+          image: "image copy 3.png"
+        },
+        {
+          id: "sunnundalu",
+          name: "Sunnundalu (1kg)",
+          price: 600,
+          originalPrice: 800,
+          image: "image copy 4.png"
+        },
+        {
+          id: "ravundalu",
+          name: "Ravundalu (1kg)",
+          price: 350,
+          originalPrice: 467,
+          image: "image copy 5.png"
+        },
+        {
+          id: "karachi",
+          name: "Karachi (5pcs box)",
+          price: 100,
+          originalPrice: 133,
+          image: "image copy 6.png"
+        },
+        {
+          id: "mamiditandra",
+          name: "Mamidi Tandra (1kg)",
+          price: 250,
+          originalPrice: 333,
+          image: "image copy 7.png"
+        },
+        {
+          id: "ariselu",
+          name: "Ariselu (1kg)",
+          price: 500,
+          originalPrice: 667,
+          image: "image copy 8.png"
+        }
+      ],
+      hotItems: [
+        {
+          id: "chegodilu",
+          name: "Chegodilu (250g)",
+          price: 80,
+          originalPrice: 107,
+          image: "image copy 10.png"
+        },
+        {
+          id: "akupokodi",
+          name: "Akupokodi (250g)",
+          price: 80,
+          originalPrice: 107,
+          image: "image copy 11.png"
+        },
+        {
+          id: "karrapusa",
+          name: "Karrapusa (250g)",
+          price: 80,
+          originalPrice: 107,
+          image: "image copy 12.png"
+        },
+        {
+          id: "pappuchegodi",
+          name: "Pappu Chegodi (250g)",
+          price: 80,
+          originalPrice: 107,
+          image: "image copy 9.png"
+        },
+        {
+          id: "janthikalu",
+          name: "Janthikalu (250g)",
+          price: 80,
+          originalPrice: 107,
+          image: "image copy 13.png"
+        },
+        {
+          id: "kommulu",
+          name: "Kommulu (250g)",
+          price: 80,
+          originalPrice: 107,
+          image: "image copy 14.png"
+        },
+        {
+          id: "appadalu",
+          name: "Appadalu (250g)",
+          price: 80,
+          originalPrice: 107,
+          image: "image copy 15.png"
+        }
+      ]
+    };
+
+    // Cart functionality
+    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+    
+    // DOM Elements
+    const cartIcon = document.getElementById('cartIcon');
+    const cartOverlay = document.getElementById('cartOverlay');
+    const closeCart = document.getElementById('closeCart');
+    const cartCount = document.getElementById('cartCount');
+    const cartItems = document.getElementById('cartItems');
+    const customerInfo = document.getElementById('customerInfo');
+    const subtotalEl = document.getElementById('subtotal');
+    const discountEl = document.getElementById('discount');
+    const deliveryEl = document.getElementById('delivery');
+    const totalEl = document.getElementById('total');
+    const checkoutBtn = document.getElementById('checkoutBtn');
+    
+    // Event Listeners
+    cartIcon.addEventListener('click', openCart);
+    closeCart.addEventListener('click', closeCartFunc);
+    checkoutBtn.addEventListener('click', placeOrder);
+    
+    // Initialize the page
+    document.addEventListener('DOMContentLoaded', () => {
+      renderProducts();
+      updateCartCount();
+      renderCart();
+    });
+    
+    // Render products
+    function renderProducts() {
+      const sweetItemsContainer = document.getElementById('sweetItems');
+      const hotItemsContainer = document.getElementById('hotItems');
+      
+      // Render sweet items
+      products.sweets.forEach(product => {
+        sweetItemsContainer.appendChild(createProductCard(product));
+      });
+      
+      // Render hot items
+      products.hotItems.forEach(product => {
+        hotItemsContainer.appendChild(createProductCard(product));
+      });
+    }
+    
+    // Create product card
+    function createProductCard(product) {
+      const discountPercent = Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100);
+      
+      const card = document.createElement('div');
+      card.className = 'product';
+      card.innerHTML = `
+        <div class="product-image">
+          <img src="${product.image || 'placeholder.jpg'}" alt="${product.name}" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+        <div class="product-content">
+          <h4>${product.name}</h4>
+          <div class="product-price">
+            <span class="current-price">₹${product.price}</span>
+            <span class="original-price">₹${product.originalPrice}</span>
+            <span class="discount-percent">${discountPercent}% OFF</span>
+          </div>
+          <div class="qty-control">
+            <button class="qty-btn minus" onclick="updateQty('${product.id}', -1)">-</button>
+            <input type="number" class="qty-input" id="qty-${product.id}" value="1" min="1">
+            <button class="qty-btn plus" onclick="updateQty('${product.id}', 1)">+</button>
+          </div>
+          <button class="add-to-cart" onclick="addToCart('${product.id}')">
+            <i class="fas fa-cart-plus"></i> Add to Cart
+          </button>
+        </div>
+      `;
+      return card;
+    }
+    
+    // Update quantity
+    function updateQty(productId, change) {
+      const input = document.getElementById(`qty-${productId}`);
+      let newValue = parseInt(input.value) + change;
+      if (newValue < 1) newValue = 1;
+      input.value = newValue;
+    }
+    
+    // Add to cart
+    function addToCart(productId) {
+      const allProducts = [...products.sweets, ...products.hotItems];
+      const product = allProducts.find(p => p.id === productId);
+      const qtyInput = document.getElementById(`qty-${productId}`);
+      const qty = parseInt(qtyInput.value) || 1;
+      
+      // Check if product already in cart
+      const existingItem = cart.find(item => item.id === productId);
+      
+      if (existingItem) {
+        existingItem.qty += qty;
+      } else {
+        cart.push({
+          id: productId,
+          name: product.name,
+          price: product.price,
+          originalPrice: product.originalPrice,
+          image: product.image,
+          qty: qty
+        });
+      }
+      
+      // Reset quantity
+      qtyInput.value = 1;
+      
+      // Update cart
+      saveCart();
+      updateCartCount();
+      renderCart();
+      
+      // Show cart
+      openCart();
+    }
+    
+    // Remove from cart
+    function removeFromCart(productId) {
+      cart = cart.filter(item => item.id !== productId);
+      saveCart();
+      updateCartCount();
+      renderCart();
+    }
+    
+    // Update cart item quantity
+    function updateCartQty(productId, change) {
+      const item = cart.find(item => item.id === productId);
+      if (item) {
+        item.qty += change;
+        if (item.qty < 1) {
+          removeFromCart(productId);
+          return;
+        }
+        saveCart();
+        renderCart();
+      }
+    }
+    
+    // Save cart to localStorage
+    function saveCart() {
+      localStorage.setItem('cart', JSON.stringify(cart));
+    }
+    
+    // Update cart count
+    function updateCartCount() {
+      const count = cart.reduce((total, item) => total + item.qty, 0);
+      cartCount.textContent = count;
+    }
+    
+    // Render cart items
+    function renderCart() {
+      cartItems.innerHTML = '';
+      
+      if (cart.length === 0) {
+        customerInfo.style.display = 'none';
+        cartItems.innerHTML = `
+          <div class="empty-cart">
+            <i class="fas fa-shopping-cart"></i>
+            <h4>Your cart is empty</h4>
+            <p>Add some delicious sweets to your cart!</p>
+          </div>
+        `;
+      } else {
+        customerInfo.style.display = 'block';
+        cart.forEach(item => {
+          const cartItem = document.createElement('div');
+          cartItem.className = 'cart-item';
+          cartItem.innerHTML = `
+            <div class="cart-item-image">
+              <img src="${item.image || 'placeholder.jpg'}" alt="${item.name}" style="width:100%;height:100%;object-fit:cover;">
+            </div>
+            <div class="cart-item-details">
+              <div class="cart-item-name">${item.name}</div>
+              <div class="cart-item-price">₹${item.price} × ${item.qty} = ₹${item.price * item.qty}</div>
+              <div class="cart-item-qty">
+                <button class="qty-btn" onclick="updateCartQty('${item.id}', -1)">-</button>
+                <span class="qty-value">${item.qty}</span>
+                <button class="qty-btn" onclick="updateCartQty('${item.id}', 1)">+</button>
+              </div>
+              <button class="remove-item" onclick="removeFromCart('${item.id}')">
+                <i class="fas fa-trash"></i> Remove
+              </button>
+            </div>
+          `;
+          cartItems.appendChild(cartItem);
+        });
+      }
+      
+      updateCartSummary();
+    }
+    
+    // Update cart summary
+    function updateCartSummary() {
+      const subtotal = cart.reduce((total, item) => total + (item.price * item.qty), 0);
+      const discount = subtotal * 0.25;
+      const total = subtotal - discount + delivery;
+      
+      subtotalEl.textContent = `₹${subtotal}`;
+      discountEl.textContent = `-₹${discount}`;
+      
+      totalEl.textContent = `₹${total}`;
+    }
+    
+    // Open cart
+    function openCart() {
+      cartOverlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    
+    // Close cart
+    function closeCartFunc() {
+      cartOverlay.classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+    
+    // Place order
+    function placeOrder() {
+      if (cart.length === 0) {
+        alert('Your cart is empty!');
+        return;
+      }
+
+      // Get customer details
+      const name = document.getElementById('customerName').value;
+      const phone = document.getElementById('customerPhone').value;
+      const address = document.getElementById('customerAddress').value;
+      const notes = document.getElementById('customerNotes').value;
+
+      // Validate required fields
+      if (!name || !phone || !address) {
+        alert('Please fill in all required fields (Name, Phone, Address)');
+        return;
+      }
+
+      // Calculate order details
+      const subtotal = cart.reduce((total, item) => total + (item.price * item.qty), 0);
+      const discount = subtotal * 0.25;
+     
+      const total = subtotal - discount + delivery;
+      
+      // Create WhatsApp message
+      let message = 'Hello! I would like to place an order:%0A%0A';
+      message += '*Order Details:*%0A';
+      
+      cart.forEach(item => {
+        message += `- ${item.qty} x ${item.name} @ ₹${item.price} = ₹${item.price * item.qty}%0A`;
+      });
+      
+      message += '%0A';
+      message += `*Subtotal:* ₹${subtotal}%0A`;
+      message += `*Discount (25%):* -₹${discount}%0A`;
+      message += `*Delivery:* ${delivery === 0 ? 'FREE' : '₹' + delivery}%0A`;
+      message += `*Total:* ₹${total}%0A%0A`;
+      message += '*My Details:*%0A';
+      message += `Name: ${name}%0A`;
+      message += `Phone: ${phone}%0A`;
+      message += `Address: ${address}%0A`;
+      if (notes) {
+        message += `Special Instructions: ${notes}%0A`;
+      }
+      message += '%0APlease confirm my order. Thank you!';
+      
+      // Open WhatsApp
+      window.open(`https://wa.me/919133707756?text=${encodeURIComponent(message)}`, '_blank');
+    }
+    
+    // Make functions global
+    window.updateQty = updateQty;
+    window.addToCart = addToCart;
+    window.updateCartQty = updateCartQty;
+    window.removeFromCart = removeFromCart;
+  </script>
+</body>
+</html>
