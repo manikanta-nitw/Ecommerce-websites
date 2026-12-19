@@ -1,44 +1,17 @@
-![Andhra storefronts · Responsive UI · Product catalogues](./docs/portfolio-cover.svg)
+<div align="center">
 
-# Andhra food storefronts
+# Andhra, in two storefronts
 
-**Two storefronts, two buying journeys**
+**SP Andhra Pickles** &nbsp; / &nbsp; **Narasimha Pootharekulu**
 
-Compare how the pickle and Pootharekulu catalogues present products on a phone. Follow a product from its image and description to the order enquiry.
+Two responsive catalogues for regional foods. Select a screenshot to visit the storefront.
 
-[Manikanta Mommileti](https://github.com/manikanta-nitw)  ·  [Project directory](https://github.com/manikanta-nitw#project-directory)
+</div>
 
----
-
-Two fully responsive e-commerce websites built to showcase Andhra’s
-traditional food items — **Non-Veg Pickles** and **Pootharekulu** — using a
-clean and modern UI.
-
----
-
-## Live Demo Links
-
-| Website | Link |
-|--------|------|
-| 🥗 SP Andhra Pickles | https://spandhrapickles.netlify.app/ |
-| 🍬 Narasimha Pootharekulu | https://narasimhapootharekulu.netlify.app/ |
-
----
-
-## Screenshots
-
-### 🥗 SP Andhra Pickles  
-
-
-![SP Andhra Pickles](./images/screencapture-spandhrapickles-netlify-app-2025-11-20-19_13_51.png)
-
----
-
-### 🍬 Narasimha Pootharekulu  
-
-![Narasimhapootharekulu](./images/screencapture-narasimhapootharekulu-netlify-app-2025-11-20-19_15_34.png)
-
----
+<table><tr><th>SP Andhra Pickles</th><th>Narasimha Pootharekulu</th></tr><tr>
+<td width="50%" valign="top"><a href="https://spandhrapickles.netlify.app/"><img width="100%" src="./images/screencapture-spandhrapickles-netlify-app-2025-11-20-19_13_51.png" alt="SP Andhra Pickles storefront"/></a></td>
+<td width="50%" valign="top"><a href="https://narasimhapootharekulu.netlify.app/"><img width="100%" src="./images/screencapture-narasimhapootharekulu-netlify-app-2025-11-20-19_15_34.png" alt="Narasimha Pootharekulu storefront"/></a></td>
+</tr></table>
 
 ## Project Overview
 
@@ -55,7 +28,7 @@ Both sites highlight:
 
 ---
 
-## 🧩 Features
+## Storefront details
 
 ### Common Features
 - Responsive design  
@@ -78,21 +51,10 @@ Both sites highlight:
 
 ---
 
-📦 Future Enhancements
+## Scope
 
-Add real cart + checkout
+Orders begin through WhatsApp. An integrated cart, payment processing and an admin dashboard remain future work.
 
-Connect payment gateway
+---
 
-Add product ratings
-
-Add admin dashboard
-
-Backend using Node + MongoDB
-
-Advanced animations
-
-✍️ Author
-
-Manikanta (NITW)
-GitHub: https://github.com/manikanta-nitw
+[Manikanta Mommileti](https://github.com/manikanta-nitw) · [Project directory](https://github.com/manikanta-nitw#project-directory)
