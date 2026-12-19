@@ -30,17 +30,13 @@ clean and modern UI.
 ### 🥗 SP Andhra Pickles  
 
 
-**Raw GitHub Link (works anywhere):**
-
-![SP Andhra Pickles](https://raw.githubusercontent.com/manikanta-nitw/Ecommerce-websites/main/images/screencapture-spandhrapickles-netlify-app-2025-11-20-19_13_51.png)
+![SP Andhra Pickles](./images/screencapture-spandhrapickles-netlify-app-2025-11-20-19_13_51.png)
 
 ---
 
 ### 🍬 Narasimha Pootharekulu  
 
-**Raw GitHub Link (works anywhere):**
-
-![Narasimhapootharekulu](https://raw.githubusercontent.com/manikanta-nitw/Ecommerce-websites/main/images/screencapture-narasimhapootharekulu-netlify-app-2025-11-20-19_15_34.png)
+![Narasimhapootharekulu](./images/screencapture-narasimhapootharekulu-netlify-app-2025-11-20-19_15_34.png)
 
 ---
 
