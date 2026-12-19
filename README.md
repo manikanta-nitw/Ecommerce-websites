@@ -1,4 +1,14 @@
-# 🛒 Ecommerce Websites — Project Report
+![Andhra storefronts · Responsive UI · Product catalogues](./docs/portfolio-cover.svg)
+
+# Andhra food storefronts
+
+**Two storefronts, two buying journeys**
+
+Compare how the pickle and Pootharekulu catalogues present products on a phone. Follow a product from its image and description to the order enquiry.
+
+[Manikanta Mommileti](https://github.com/manikanta-nitw)  ·  [Project directory](https://github.com/manikanta-nitw#project-directory)
+
+---
 
 Two fully responsive e-commerce websites built to showcase Andhra’s
 traditional food items — **Non-Veg Pickles** and **Pootharekulu** — using a
@@ -6,7 +16,7 @@ clean and modern UI.
 
 ---
 
-## 🌐 Live Demo Links
+## Live Demo Links
 
 | Website | Link |
 |--------|------|
@@ -15,7 +25,7 @@ clean and modern UI.
 
 ---
 
-## 🖼️ Screenshots
+## Screenshots
 
 ### 🥗 SP Andhra Pickles  
 
@@ -34,7 +44,7 @@ clean and modern UI.
 
 ---
 
-## 🎯 Project Overview
+## Project Overview
 
 This repository contains two static websites showcasing Andhra’s
 traditional food culture through visually appealing e-commerce templates.
